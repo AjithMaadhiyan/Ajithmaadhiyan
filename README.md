@@ -1,9 +1,6 @@
 <!-- ===== TERMINAL HERO CARD ===== -->
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ajithkumar-M/Ajithkumar-M/main/terminal-card.svg"
-       alt="M Ajithkumar terminal card"
-       width="100%">
+  <img src="./terminal-card.svg" alt="M Ajithkumar terminal card" width="100%">
 </div>
 
 <!-- ===== END TERMINAL HERO CARD ===== -->
