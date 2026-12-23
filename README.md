@@ -9,7 +9,7 @@
 ## Hi there 👋 It's me M Ajithkumar
 ### 🚀 Aspiring DevOps Engineer | B.Tech in AI & Data Science 
 🤜I am a results-driven professional specializing in automating deployment processes, containerizing applications, and managing cloud infrastructure.My focus is on bridging the gap between intelligent data systems and robust DevOps lifecycles.
-<img align="right" width="260" height="260" src="https://raw.githubusercontent.com/Ajithkumar-M/Ajithkumar-M/main/profile-animated.svg">
+
 - 🔭 **Currently:** DevOps Intern managing and automating cloud infrastructure and CI/CD pipelines.
 - 🌱 **Learning:** Scaling microservices with Kubernetes and advanced Infrastructure as Code (IaC)
 - 🛠️ **Key Achievement:** Improved deployment efficiency by approximately 80% through cloud optimization at AWS.
